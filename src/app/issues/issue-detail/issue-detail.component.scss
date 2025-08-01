@@ -1,0 +1,93 @@
+@import "variables";
+
+.issue-404 {
+  h1 {
+    text-align: left;
+  }
+
+  p {
+    margin: 16px 0;
+  }
+}
+
+dl {
+  margin-top: 0;
+
+  > div {
+    margin-bottom: 15px;
+  }
+
+  // this was done to mimic a table I removed, design preferences
+  // aren't set in stone here
+  dt {
+    font-weight: 500;
+    opacity: 0.54;
+    margin: 2px 0;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.event-detail-card {
+  margin-right: 16px;
+
+  .tab-nav-container {
+    margin-bottom: 16px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  }
+
+  @media screen and (max-width: $medium - 1) {
+    margin-right: 0;
+  }
+
+  > .tabbed-nav {
+    margin: -16px -16px 16px;
+  }
+}
+
+mat-grid-list {
+  height: 90vh;
+}
+
+.tags {
+  display: flex;
+  justify-content: space-between;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30px;
+
+  @media screen and (max-width: $medium - 1) {
+    flex-direction: column-reverse;
+  }
+
+  .left {
+    flex: 75%;
+    overflow: hidden;
+
+    @media screen and (max-width: $medium - 1) {
+      width: 100%;
+    }
+  }
+
+  .right {
+    flex: 25%;
+
+    @media screen and (max-width: $medium - 1) {
+      width: 100%;
+      margin-bottom: 30px;
+    }
+  }
+}
+
+table.mat-table {
+  background: none;
+}
+
+.report-badge > span {
+  text-overflow: initial;
+}

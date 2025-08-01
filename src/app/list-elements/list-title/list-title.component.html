@@ -1,0 +1,8 @@
+@if (title) {
+  <h1 class="mat-headline-4" data-cy="list-title">
+    {{ title }}
+    @if (searchHits) {
+      ({{ searchHits }})
+    }
+  </h1>
+}

@@ -1,0 +1,60 @@
+@import "variables";
+
+mat-card {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.mat-body-1 {
+  margin-bottom: 0;
+}
+
+mat-error {
+  margin-bottom: 10px;
+  display: block;
+}
+
+.page-header {
+  flex-wrap: wrap;
+}
+
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.visualization {
+  position: relative;
+  margin: -10px 0 20px;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.display-bar {
+  width: 100%;
+  height: 8px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.total-events {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.event-count {
+  display: inline-block;
+  position: relative;
+  transform: translateX(-50%);
+
+  &--left {
+    transform: translateX(0);
+  }
+
+  &--right {
+    transform: translateX(-100%);
+  }
+}
