@@ -5,6 +5,7 @@ import { CommentsComponent } from "./comments/comments.component";
 import { EventDetailComponent } from "./issue-detail/event-detail/event-detail.component";
 import { UserReportsIssueComponent } from "./user-reports-issue/user-reports-issue";
 import { MergedComponent } from "./merged/merged.component";
+import { AiAnalysisComponent } from "./ai-analysis/ai-analysis.component";
 
 export default [
   {
@@ -21,6 +22,7 @@ export default [
       { path: "merged", component: MergedComponent },
       { path: "user-reports", component: UserReportsIssueComponent },
       { path: "events/:event-id", component: EventDetailComponent },
+      { path: "ai-analysis", component: AiAnalysisComponent },
     ],
   },
 ] as Route[];

@@ -3029,6 +3029,7 @@ export interface components {
         };
         /** IssueDetailSchema */
         IssueDetailSchema: {
+            aiAnalysis?: string | null;
             /** Id */
             id: string;
             /** Count */
@@ -3136,6 +3137,7 @@ export interface components {
         };
         /** IssueSchema */
         IssueSchema: {
+            aiAnalysis?: string | null;
             /** Id */
             id: string;
             /** Count */
@@ -3173,6 +3175,7 @@ export interface components {
              * Statusdetails
              * @default {}
              */
+
             statusDetails: {
                 [key: string]: string;
             } | null;

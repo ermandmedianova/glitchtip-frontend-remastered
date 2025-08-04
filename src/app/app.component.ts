@@ -10,7 +10,6 @@ import { UserService } from "./api/user/user.service";
 import { setTheme } from "./shared/shared.utils";
 import { AuthService } from "./auth.service";
 import { MatIconRegistry } from "@angular/material/icon";
-
 @Component({
   selector: "gt-root",
   templateUrl: "./app.component.html",

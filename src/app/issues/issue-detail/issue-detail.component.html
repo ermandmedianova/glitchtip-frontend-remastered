@@ -4,14 +4,14 @@
       <mat-card class="auth-form issue-404">
         <mat-card-content>
           <h1 class="mat-headline-4" i18n>Issue not found</h1>
-          <p class="mat-body-1" i18n
-            >This may be because the URL is pointing to an issue that doesn't
-            exist or was deleted.</p
-          >
-          <p class="mat-body-1" i18n
-            >It's also possible that this issue was reported to a project that
-            you are not able to access.</p
-          >
+          <p class="mat-body-1" i18n>
+            This may be because the URL is pointing to an issue that doesn't
+            exist or was deleted.
+          </p>
+          <p class="mat-body-1" i18n>
+            It's also possible that this issue was reported to a project that
+            you are not able to access.
+          </p>
           <a
             mat-flat-button
             color="primary"
@@ -46,7 +46,7 @@
         </button>
       }
       @if (issue?.status !== "ignored") {
-        <button mat-stroked-button (click)="markIgnored()"> Ignore </button>
+        <button mat-stroked-button (click)="markIgnored()">Ignore</button>
       }
       <button
         mat-icon-button
@@ -128,6 +128,15 @@
               #merged="routerLinkActive"
               i18n
               >Merged</a
+            >
+            <a
+              mat-tab-link
+              [routerLink]="['ai-analysis']"
+              routerLinkActive
+              [active]="aiAnalysis.isActive"
+              #aiAnalysis="routerLinkActive"
+              i18n
+              >AI Analysis</a
             >
           </nav>
         </div>

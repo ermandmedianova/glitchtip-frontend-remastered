@@ -1,0 +1,9 @@
+@if (aiAnalysis()) {
+  <markdown [data]="aiAnalysis()"></markdown>
+} @else {
+  <mat-card>
+    <mat-card-content>
+      <p i18n>No AI analysis available for this issue.</p>
+    </mat-card-content>
+  </mat-card>
+}

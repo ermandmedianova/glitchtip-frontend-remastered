@@ -205,6 +205,7 @@ export interface IssueDetail extends Issue {
   pluginContexts: string[];
   lastRelease: string | null;
   activity: Activity[];
+  aiAnalysis?: string | null;
 }
 
 export interface UpdateStatusResponse {
